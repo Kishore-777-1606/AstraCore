@@ -1,0 +1,207 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\AstraCore\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D5A17DFE-54EB-1C0E-1F6D-78CC53F71DCD}|src\\AstraCore.App\\AstraCore.App.csproj|e:\\astracore\\src\\astracore.app\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{D5A17DFE-54EB-1C0E-1F6D-78CC53F71DCD}|src\\AstraCore.App\\AstraCore.App.csproj|solutionrelative:src\\astracore.app\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D5A17DFE-54EB-1C0E-1F6D-78CC53F71DCD}|src\\AstraCore.App\\AstraCore.App.csproj|e:\\astracore\\src\\astracore.app\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D5A17DFE-54EB-1C0E-1F6D-78CC53F71DCD}|src\\AstraCore.App\\AstraCore.App.csproj|solutionrelative:src\\astracore.app\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D5A17DFE-54EB-1C0E-1F6D-78CC53F71DCD}|src\\AstraCore.App\\AstraCore.App.csproj|e:\\astracore\\src\\astracore.app\\services\\loggerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D5A17DFE-54EB-1C0E-1F6D-78CC53F71DCD}|src\\AstraCore.App\\AstraCore.App.csproj|solutionrelative:src\\astracore.app\\services\\loggerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D5A17DFE-54EB-1C0E-1F6D-78CC53F71DCD}|src\\AstraCore.App\\AstraCore.App.csproj|e:\\astracore\\src\\astracore.app\\services\\configurationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D5A17DFE-54EB-1C0E-1F6D-78CC53F71DCD}|src\\AstraCore.App\\AstraCore.App.csproj|solutionrelative:src\\astracore.app\\services\\configurationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D5A17DFE-54EB-1C0E-1F6D-78CC53F71DCD}|src\\AstraCore.App\\AstraCore.App.csproj|e:\\astracore\\src\\astracore.app\\viewmodel\\mainwindowviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D5A17DFE-54EB-1C0E-1F6D-78CC53F71DCD}|src\\AstraCore.App\\AstraCore.App.csproj|solutionrelative:src\\astracore.app\\viewmodel\\mainwindowviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D5A17DFE-54EB-1C0E-1F6D-78CC53F71DCD}|src\\AstraCore.App\\AstraCore.App.csproj|e:\\astracore\\src\\astracore.app\\app.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D5A17DFE-54EB-1C0E-1F6D-78CC53F71DCD}|src\\AstraCore.App\\AstraCore.App.csproj|solutionrelative:src\\astracore.app\\app.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D5A17DFE-54EB-1C0E-1F6D-78CC53F71DCD}|src\\AstraCore.App\\AstraCore.App.csproj|e:\\astracore\\src\\astracore.app\\mainwindow.axaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{D5A17DFE-54EB-1C0E-1F6D-78CC53F71DCD}|src\\AstraCore.App\\AstraCore.App.csproj|solutionrelative:src\\astracore.app\\mainwindow.axaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D5A17DFE-54EB-1C0E-1F6D-78CC53F71DCD}|src\\AstraCore.App\\AstraCore.App.csproj|e:\\astracore\\src\\astracore.app\\mainwindow.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D5A17DFE-54EB-1C0E-1F6D-78CC53F71DCD}|src\\AstraCore.App\\AstraCore.App.csproj|solutionrelative:src\\astracore.app\\mainwindow.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D5A17DFE-54EB-1C0E-1F6D-78CC53F71DCD}|src\\AstraCore.App\\AstraCore.App.csproj|e:\\astracore\\src\\astracore.app\\viewmodel\\viewmodelbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D5A17DFE-54EB-1C0E-1F6D-78CC53F71DCD}|src\\AstraCore.App\\AstraCore.App.csproj|solutionrelative:src\\astracore.app\\viewmodel\\viewmodelbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D5A17DFE-54EB-1C0E-1F6D-78CC53F71DCD}|src\\AstraCore.App\\AstraCore.App.csproj|e:\\astracore\\src\\astracore.app\\astracore.app.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{D5A17DFE-54EB-1C0E-1F6D-78CC53F71DCD}|src\\AstraCore.App\\AstraCore.App.csproj|solutionrelative:src\\astracore.app\\astracore.app.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D5A17DFE-54EB-1C0E-1F6D-78CC53F71DCD}|src\\AstraCore.App\\AstraCore.App.csproj|e:\\astracore\\src\\astracore.app\\app.axaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{D5A17DFE-54EB-1C0E-1F6D-78CC53F71DCD}|src\\AstraCore.App\\AstraCore.App.csproj|solutionrelative:src\\astracore.app\\app.axaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "App.axaml.cs",
+              "DocumentMoniker": "E:\\AstraCore\\src\\AstraCore.App\\App.axaml.cs",
+              "RelativeDocumentMoniker": "src\\AstraCore.App\\App.axaml.cs",
+              "ToolTip": "E:\\AstraCore\\src\\AstraCore.App\\App.axaml.cs",
+              "RelativeToolTip": "src\\AstraCore.App\\App.axaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-08T16:29:36.546Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MainWindow.axaml.cs",
+              "DocumentMoniker": "E:\\AstraCore\\src\\AstraCore.App\\MainWindow.axaml.cs",
+              "RelativeDocumentMoniker": "src\\AstraCore.App\\MainWindow.axaml.cs",
+              "ToolTip": "E:\\AstraCore\\src\\AstraCore.App\\MainWindow.axaml.cs",
+              "RelativeToolTip": "src\\AstraCore.App\\MainWindow.axaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-08T15:50:07.31Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MainWindow.axaml",
+              "DocumentMoniker": "E:\\AstraCore\\src\\AstraCore.App\\MainWindow.axaml",
+              "RelativeDocumentMoniker": "src\\AstraCore.App\\MainWindow.axaml",
+              "ToolTip": "E:\\AstraCore\\src\\AstraCore.App\\MainWindow.axaml",
+              "RelativeToolTip": "src\\AstraCore.App\\MainWindow.axaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-07-08T15:49:33.327Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\AstraCore\\src\\AstraCore.App\\Program.cs",
+              "RelativeDocumentMoniker": "src\\AstraCore.App\\Program.cs",
+              "ToolTip": "E:\\AstraCore\\src\\AstraCore.App\\Program.cs",
+              "RelativeToolTip": "src\\AstraCore.App\\Program.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAADwvy8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-07T17:22:15.601Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "E:\\AstraCore\\src\\AstraCore.App\\appsettings.json",
+              "RelativeDocumentMoniker": "src\\AstraCore.App\\appsettings.json",
+              "ToolTip": "E:\\AstraCore\\src\\AstraCore.App\\appsettings.json",
+              "RelativeToolTip": "src\\AstraCore.App\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-07-07T18:12:57.523Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "LoggerService.cs",
+              "DocumentMoniker": "E:\\AstraCore\\src\\AstraCore.App\\Services\\LoggerService.cs",
+              "RelativeDocumentMoniker": "src\\AstraCore.App\\Services\\LoggerService.cs",
+              "ToolTip": "E:\\AstraCore\\src\\AstraCore.App\\Services\\LoggerService.cs",
+              "RelativeToolTip": "src\\AstraCore.App\\Services\\LoggerService.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAADwvysAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-07T18:24:53.05Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ConfigurationService.cs",
+              "DocumentMoniker": "E:\\AstraCore\\src\\AstraCore.App\\Services\\ConfigurationService.cs",
+              "RelativeDocumentMoniker": "src\\AstraCore.App\\Services\\ConfigurationService.cs",
+              "ToolTip": "E:\\AstraCore\\src\\AstraCore.App\\Services\\ConfigurationService.cs",
+              "RelativeToolTip": "src\\AstraCore.App\\Services\\ConfigurationService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-07T18:14:59.097Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MainWindowViewModel.cs",
+              "DocumentMoniker": "E:\\AstraCore\\src\\AstraCore.App\\ViewModel\\MainWindowViewModel.cs",
+              "RelativeDocumentMoniker": "src\\AstraCore.App\\ViewModel\\MainWindowViewModel.cs",
+              "ToolTip": "E:\\AstraCore\\src\\AstraCore.App\\ViewModel\\MainWindowViewModel.cs",
+              "RelativeToolTip": "src\\AstraCore.App\\ViewModel\\MainWindowViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-08T15:14:44.958Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ViewModelBase.cs",
+              "DocumentMoniker": "E:\\AstraCore\\src\\AstraCore.App\\ViewModel\\ViewModelBase.cs",
+              "RelativeDocumentMoniker": "src\\AstraCore.App\\ViewModel\\ViewModelBase.cs",
+              "ToolTip": "E:\\AstraCore\\src\\AstraCore.App\\ViewModel\\ViewModelBase.cs",
+              "RelativeToolTip": "src\\AstraCore.App\\ViewModel\\ViewModelBase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-08T15:14:26.185Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AstraCore.App.csproj",
+              "DocumentMoniker": "E:\\AstraCore\\src\\AstraCore.App\\AstraCore.App.csproj",
+              "RelativeDocumentMoniker": "src\\AstraCore.App\\AstraCore.App.csproj",
+              "ToolTip": "E:\\AstraCore\\src\\AstraCore.App\\AstraCore.App.csproj",
+              "RelativeToolTip": "src\\AstraCore.App\\AstraCore.App.csproj",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAmwCYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-07-07T18:11:15.499Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "App.axaml",
+              "DocumentMoniker": "E:\\AstraCore\\src\\AstraCore.App\\App.axaml",
+              "RelativeDocumentMoniker": "src\\AstraCore.App\\App.axaml",
+              "ToolTip": "E:\\AstraCore\\src\\AstraCore.App\\App.axaml",
+              "RelativeToolTip": "src\\AstraCore.App\\App.axaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-07-08T14:53:56.447Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
