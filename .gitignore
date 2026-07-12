@@ -6,16 +6,16 @@
 bin/
 obj/
 
+# Logs
+Logs/
+*.log
+
 # User files
 *.user
 *.suo
 
 # Rider
 .idea/
-
-# Logs
-Logs/
-*.log
 
 # Windows
 Thumbs.db
